@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security problem
-    url: https://github.com/KamiSama-97/centrex-docs/security/advisories/new
+    url: https://github.com/KamiSama-97/centrex-genesys-cloud-mcp-server/security/advisories/new
     about: Report it in private. Do not open a public issue.

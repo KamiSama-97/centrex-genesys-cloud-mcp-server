@@ -5,7 +5,7 @@
 Do not open a public issue for a security problem. Use **Report a vulnerability** in the Security tab of this
 repository; the report is private.
 
-Say which version of Centrex you use (`npm ls -g centrex`), what you
+Say which version of Centrex you use (`npm ls -g centrex-genesys-cloud-mcp-server`), what you
 did and what happened. Never include a client secret, a token or data of your org. Replace every identifier
 with a made-up one.
 
