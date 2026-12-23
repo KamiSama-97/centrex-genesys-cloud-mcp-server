@@ -18,7 +18,7 @@ The output or the error (`{ "error": { ... } }`), with identifiers replaced.
 
 ## Environment
 
-- Centrex version (`npm ls -g centrex`):
+- Centrex version (`npm ls -g centrex-genesys-cloud-mcp-server`):
 - Node.js version (`node --version`):
 - Operating system:
 - Client (terminal, Claude Code, GitHub Copilot, Devin):
