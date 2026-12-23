@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/centrex-genesys-cloud-mcp-server"><img src="https://img.shields.io/npm/v/centrex-genesys-cloud-mcp-server?color=ff4500&label=npm" alt="Centrex on npm"></a>
   <a href="https://www.npmjs.com/package/centrex-genesys-cloud-mcp-server"><img src="https://img.shields.io/node/v/centrex-genesys-cloud-mcp-server?color=ff4500" alt="Node.js 22 or later"></a>
-  <a href="https://glama.ai/mcp/servers/KamiSama-97/centrex-genesys-cloud-mcp-server"><img src="https://glama.ai/mcp/servers/KamiSama-97/centrex-genesys-cloud-mcp-server/badges/score.svg" alt="Centrex: MCP server for Genesys Cloud, quality and maintenance score on Glama"></a>
+  <a href="https://glama.ai/mcp/servers/KamiSama-97/centrex-docs"><img src="https://glama.ai/mcp/servers/KamiSama-97/centrex-docs/badges/score.svg" alt="Centrex: MCP server for Genesys Cloud, quality and maintenance score on Glama"></a>
 </p>
 
 <p align="center">
